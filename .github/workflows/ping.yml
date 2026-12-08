@@ -9,4 +9,4 @@ jobs:
     timeout-minutes: 3
     steps:
       - name: Trigger due push notifications
-        run: curl -fsS --max-time 120 -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" https://tashiro-personal-calendar.vercel.app/api/send-due
+        run: 'curl -fsS --max-time 120 -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" https://tashiro-personal-calendar.vercel.app/api/send-due'
